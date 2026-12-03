@@ -1,0 +1,16 @@
+{
+  "name": "projetobibliotecagiovanna",
+  "version": "1.0.0",
+  "description": "Atividade com fins de rodar uma biblioteca para demonstração",
+  "main": "script.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "Giovanna Yukê",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "animejs": "^5.0.0"
+  }
+}
