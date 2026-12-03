@@ -1,26 +1,81 @@
+
 <!DOCTYPE html>
-<html lang="pt-br">
+<html lang="pt-BR">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="stylesheet" href="style.css">
-    <script src="script.js" defer></script>
-    <title>Atividade Biblioteca</title>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Atividade Biblioteca</title>
+
+  <!-- Biblioteca de ícones Flaticon -->
+  <link
+    rel="stylesheet"
+    href="https://cdn-uicons.flaticon.com/uicons-solid-straight/css/uicons-solid-straight.css"
+  >
+
+  <!-- Seu CSS -->
+  <link rel="stylesheet" href="style.css">
+
+  <!-- JavaScript como módulo para usar import -->
+  <script type="module" src="script.js"></script>
 </head>
+
 <body>
-    
-<div class="card-container">
-    <button class="seta esquerda" onclick="mudarItem(-1)">&#10094;</button>
-    
-    <div id="conteudo">
-      <h2 id="titulo">Item 1</h2>
-      <p id="descricao">Descrição do primeiro item.</p>
-    </div>
+  <main class="pagina">
 
-    <button class="seta direita" onclick="mudarItem(1)">&#10095;</button>
-</div>
+    <div class="decoracao decoracao-um" aria-hidden="true"></div>
+    <div class="decoracao decoracao-dois" aria-hidden="true"></div>
 
-  
+    <section
+      class="card-container"
+      aria-label="Demonstração de animações de ícones"
+    >
+      <span class="etiqueta">BIBLIOTECA ANIMEJS</span>
 
+      <button
+        class="seta esquerda"
+        id="anterior"
+        type="button"
+        aria-label="Item anterior"
+      >&#10094;</button>
+
+      <div id="conteudo" aria-live="polite">
+
+        <div class="icone-fundo" id="icone-fundo">
+          <img
+            class="icone"
+            src="assets/refresh.svg"
+            alt="Ícone de atualização"
+          >
+        </div>
+
+        <span id="numero" class="numero-item">01 / 03</span>
+
+        <h1 id="titulo">Refresh</h1>
+
+        <p id="descricao">
+          Ícone em SVG
+        </p>
+
+        <span id="tipo-animacao" class="tag-animacao">Rotação</span>
+      </div>
+
+      <button
+        class="seta direita"
+        id="proximo"
+        type="button"
+        aria-label="Próximo item"
+      >&#10095;</button>
+
+      <div class="indicadores" aria-label="Posição no carrossel">
+        <span class="indicador ativo"></span>
+        <span class="indicador"></span>
+        <span class="indicador"></span>
+      </div>
+    </section>
+
+    <p class="dica">Use as setas para explorar os efeitos</p>
+
+  </main>
 </body>
 </html>
